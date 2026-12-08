@@ -3,6 +3,7 @@
 To implement Instrumentation-Amplifier-using-Op-amp
 
 **APPARATUS REQUIRED:**
+```
 S.No	Name of the Apparatus	Range	Quantity
 1.	Function Generator	3 MHz	1
 2.	DSO	30 MHz	1
@@ -11,7 +12,7 @@ S.No	Name of the Apparatus	Range	Quantity
 5.	Bread Board		1
 6.	Resistors	1K,10K,2.2K	1,4,2
 7.	Connecting wires and probes	As required	
-
+```
 **THEORY:**
 
 An instrumentation amplifier is the intermediate stage of a instrumentation system. The signal source of the instrumentation amplifier is the output of the transducer. Many transducers output do not have the ability or sufficient strength to drive the next following stages. Therefore, instrumentation amplifiers are used to amplify the low-level output signal of the transducer so that it can drive the following stages such as indicator or displays.
@@ -33,16 +34,22 @@ The output of Instumentation amplifier is given by
 
 
   **CIRCUIT DIAGRAM**
+<img width="1599" height="1039" alt="image" src="https://github.com/user-attachments/assets/40d0abb0-91a2-4783-b345-9b692364f9dc" />
 
 
   **MODEL GRAPH:**
+<img width="1475" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e87a6b9-3236-4335-bc23-ec237659b767" />
 
 
   **TABULATION:**
- 
+ <img width="1566" height="1080" alt="image" src="https://github.com/user-attachments/assets/6498a9ec-67ac-4025-8c22-e8423606a73a" />
+
 
 **MODEL CALCULATION:**
+<img width="1457" height="301" alt="image" src="https://github.com/user-attachments/assets/9d395a84-feba-485c-ae36-52098ecfe3ce" />
 
+**GRAPH:**
+<img width="1080" height="1401" alt="image" src="https://github.com/user-attachments/assets/0c58127a-c153-4cb3-a7e6-934a13793a24" />
 
 
 **RESULT:**
