@@ -49,7 +49,8 @@ The output of Instumentation amplifier is given by
 <img width="1457" height="301" alt="image" src="https://github.com/user-attachments/assets/9d395a84-feba-485c-ae36-52098ecfe3ce" />
 
 **GRAPH:**
-<img width="1080" height="1401" alt="image" src="https://github.com/user-attachments/assets/0c58127a-c153-4cb3-a7e6-934a13793a24" />
+<img width="1296" height="1600" alt="image" src="https://github.com/user-attachments/assets/1e3a8d34-24a0-4297-8315-e48ee61e97bc" />
+
 
 
 **RESULT:**
